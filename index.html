@@ -12556,9 +12556,6 @@ ${coordsStr}
               <h2>Welcome to Preparation Companion, ${EF.esc(firstName)}</h2>
               <p>Choose an examination below to enter its dedicated, isolated workspace—with syllabus setup, focused study mode, syllabus completion tracking, and exam analytics.</p>
             </div>
-            <button class="btn" id="lobby-add-exam-btn" type="button" style="background:linear-gradient(180deg,#FFD359 0%,#F5AF22 100%); color:#0E2147; font-weight:800; border-radius:99px; padding:11px 20px;">
-              ＋ Create New Exam
-            </button>
           </div>
 
           <div class="subtle-verse-banner">
@@ -12588,7 +12585,14 @@ ${coordsStr}
           <div class="card">
             <div class="prep-section-head">
               <h3>🎯 Which exam would you like to start preparing for?</h3>
-              <span class="badge badge-neutral">Each exam workspace is maintained separately</span>
+              <button
+    id="lobby-add-exam-btn"
+    class="btn"
+    style="margin-top:0; padding:8px 16px; font-size:13px;"
+    type="button"
+  >
+    + Create New Exam
+  </button>
             </div>
 
             ${exams.length === 0 ? `
